@@ -32,7 +32,7 @@ def main():
     ║ /|\ /|\ /|\ |___| ║
     ╚═══════════════════╝ v1.0 
 		"""+reset)
-		print ("                  "+y+"<===[["+s_b+" coded by"+blink+" Junaid "+reset+y+"]]===>"+reset)
+		print ("                  "+y+"<===[["+s_b+" coded by"+blink+" Junaid "+reset+y+"]]===>\n"+reset)
 		print ("               "+y+"<---("+r+" GitHub- im-junaid "+y+")--->"+y+"\n"+reset)
 
 	#gen code
